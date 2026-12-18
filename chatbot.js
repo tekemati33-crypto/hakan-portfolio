@@ -7,6 +7,9 @@ const chatInput = document.getElementById("chat-input");
 const sendButton = document.getElementById("send-chat");
 const messages = document.getElementById("chatbot-messages");
 
+// Live Python backend
+const API_URL = "https://hakan-portfolio-1.onrender.com/api/chat";
+
 // Open and close chatbot
 chatButton.addEventListener("click", function () {
     chatWindow.style.display =
@@ -33,7 +36,7 @@ async function sendMessage() {
     chatInput.value = "";
 
     try {
-        const response = await fetch("http://127.0.0.1:5001/api/chat", {
+        const response = await fetch(API_URL, {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
@@ -43,11 +46,21 @@ async function sendMessage() {
 
         const data = await response.json();
 
-        addMessage(data.reply || data.error || "No response received.", "bot-message");
+        if (!response.ok) {
+            throw new Error(data.error || "Server error");
+        }
+
+        addMessage(
+            data.reply || data.message || "No response received.",
+            "bot-message"
+        );
 
     } catch (error) {
-        addMessage("Sorry, I cannot connect to the Python server.", "bot-message");
-        console.error(error);
+        addMessage(
+            "Sorry, I cannot connect to the Python server.",
+            "bot-message"
+        );
+        console.error("Chatbot error:", error);
     }
 }
 
