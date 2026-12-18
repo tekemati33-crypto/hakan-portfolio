@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakan Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="chatbot.css">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">Teke Portfolio</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="left">
+                <h1>Hello, I'm Teke</h1>
+                <p>I'm a passionate web developer who loves building clean, fast and responsive websites.</p>
+                <a href="#contact" class="btn">Contact Me</a>
+            </div>
+            <div class="right">
+                <img src="Hakan.jpg" alt="Hakan">
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section" id="about">
+            <h2>About Me</h2>
+            <p class="section-text">
+                I'm a web developer focused on HTML, CSS and JavaScript. I enjoy turning ideas into
+                real, usable websites and I'm always learning new tools to improve my work.
+            </p>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section alt" id="skills">
+            <h2>My Skills</h2>
+            <div class="skills-container">
+                <div class="skill-card">HTML</div>
+                <div class="skill-card">CSS</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">Responsive Design</div>
+            </div>
+            <section class="skills">
+    <div class="skill-card">Python</div>
+    <div class="skill-card">PHP</div>
+    <div class="skill-card">Node.js</div>
+    <div class="skill-card">Responsive Design</div>
+</section>
+
+        <!-- SERVICES -->
+        <section class="section" id="services">
+            <h2>Services</h2>
+            <div class="skills-container">
+                <div class="skill-card">
+                    <h3>Web Design</h3>
+                    <p>Modern layouts that look great on every screen.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Web Development</h3>
+                    <p>Fast, clean and maintainable code.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>Maintenance</h3>
+                    <p>Fixes and updates for existing websites.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section alt" id="projects">
+            <h2>Projects</h2>
+            <div class="projects-container">
+                <div class="project-card">
+                    <h3>Project One</h3>
+                    <p>A responsive landing page.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Project Two</h3>
+                    <p>A small JavaScript app.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Project Three</h3>
+                    <p>A personal blog layout.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        
+<!-- CONTACT SECTION -->
+<section class="section contact-section" id="contact">
+
+    <div class="contact-heading">
+        <h2>Let's Work Together</h2>
+        <p>
+            Have a project in mind or want to work together?
+            Send me a message. I'd love to hear from you.
+        </p>
+    </div>
+
+    <div class="contact-wrapper">
+
+        <!-- CONTACT INFORMATION -->
+        <div class="contact-info">
+            <h3>Contact Information</h3>
+
+            <p>Feel free to contact me using the details below.</p>
+
+            <div class="contact-detail">
+                <span>✉</span>
+                <div>
+                    <strong>Email</strong>
+                    <p>tekemati33@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <span>☎</span>
+                <div>
+                    <strong>Phone</strong>
+                    <p>+251935486444</p>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <span>⌖</span>
+                <div>
+                    <strong>Location</strong>
+                    <p>Addis Ababa, Ethiopia</p>
+                </div>
+            </div>
+        </div>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio</title>
+
+    <!-- CSS CONNECTION -->
+    <link rel="stylesheet" href="style.css">
+        <script src="script.js"></script>
+
+    <!-- Teke Portfolio AI Chatbot -->
+    <button id="chatbot-button" title="Chat with AI">
+        💬
+    </button>
+
+    <div id="chatbot-window">
+        <div class="chatbot-header">
+            Teke AI Assistant
+        </div>
+
+        <div class="chatbot-messages" id="chatbot-messages">
+            <div class="chat-message bot-message">
+                Hello! 👋 Welcome to my portfolio.
+                How can I help you today?
+            </div>
+        </div>
+
+        <div class="chatbot-input">
+            <input type="text" id="chat-input"
+                   placeholder="Type your message...">
+            <button id="send-chat">Send</button>
+        </div>
+    </div>
+
+    <script src="chatbot.js"></script>
+</body>
+</html>
+</head>
+
+<body>
+
+   
+<!-- CONTACT FORM -->
+<section class="contact-section">
+
+    <form id="contactForm" class="contact-form">
+
+        <h3>Send Me a Message</h3>
+
+        <!-- Full Name -->
+        <label for="name">Full Name</label>
+        <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your full name"
+            maxlength="100"
+            required
+        >
+
+        <!-- Email Address -->
+        <label for="email">Email Address</label>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email address"
+            maxlength="254"
+            required
+        >
+
+        <!-- Subject -->
+        <label for="subject">Subject</label>
+        <input
+            type="text"
+            id="subject"
+            name="subject"
+            placeholder="What is your message about?"
+            required
+        >
+
+        <!-- Message -->
+        <label for="message">Your Message</label>
+        <textarea
+            id="message"
+            name="message"
+            placeholder="Write your message here..."
+            required
+        ></textarea>
+
+        <!-- Submit Button -->
+        <button type="submit" class="send-btn">
+            Send Message →
+        </button>
+
+        <p id="formStatus"></p>
+    </form>
+</section>
+      
+         </button>
+
+            <p id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+    </div>
+</section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Teke Portfolio. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
+<script src="script.js"></script>
+</body>

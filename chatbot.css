@@ -1,0 +1,89 @@
+
+/* AI Chatbot - Matching Teke Portfolio Design */
+
+#chatbot-button {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 65px;
+    height: 65px;
+    border: none;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #0000ff, #800080);
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    z-index: 9999;
+}
+
+#chatbot-window {
+    display: none;
+    position: fixed;
+    bottom: 105px;
+    right: 25px;
+    width: 350px;
+    height: 450px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+    overflow: hidden;
+    z-index: 9999;
+}
+
+.chatbot-header {
+    background: linear-gradient(135deg, #0000ff, #800080);
+    color: white;
+    padding: 18px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.chatbot-messages {
+    height: 320px;
+    padding: 15px;
+    overflow-y: auto;
+    background: #f8f9ff;
+}
+
+.chatbot-input {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #ddd;
+}
+
+.chatbot-input input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    outline: none;
+}
+
+.chatbot-input button {
+    margin-left: 8px;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 15px;
+    background: #4b00cc;
+    color: white;
+    cursor: pointer;
+}
+
+.chat-message {
+    margin-bottom: 12px;
+    padding: 10px;
+    border-radius: 12px;
+    max-width: 85%;
+}
+
+.bot-message {
+    background: #e8e6ff;
+    color: #222;
+}
+
+.user-message {
+    background: #4b00cc;
+    color: white;
+    margin-left: auto;
+}
